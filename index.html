@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Momoyo</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & Font */
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Roboto', sans-serif; }
+    body { background-color: #ffe6eb; color: #333; overflow-x: hidden; }
+
+    /* Background karakter samar */
+    body::before {
+      content: "";
+      position: fixed;
+      top:0; left:0; width:100%; height:100%;
+      background: url('https://i.ibb.co/7VdR0F6/momoyo-bear.png') center/cover no-repeat;
+      opacity: 0.05;
+      z-index: -1;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #ff4d6d, #fff 60%);
+      color: #fff;
+      animation: headerFade 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p.slogan {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: #ff8cb3;
+    }
+
+    @keyframes headerFade {
+      0% { opacity:0; transform: translateY(-50px);}
+      100% { opacity:1; transform: translateY(0);}
+    }
+
+    /* Section kelebihan */
+    section.features {
+      padding: 60px 20px;
+      background: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: #ffe6eb;
+      border-radius: 20px;
+      padding: 30px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.4s;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .feature-card img {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+
+    .feature-card h3 { color: #ff4d6d; margin-bottom: 10px; }
+    .feature-card p { color: #333; font-size: 0.9rem; }
+
+    /* Tombol Info */
+    .btn-info {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #ff8cb3;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+      font-weight: bold;
+    }
+
+    .btn-info:hover {
+      background: #ff4d6d;
+    }
+
+    /* Galeri Menu */
+    section.gallery {
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #fff, #ffe6eb);
+      text-align: center;
+    }
+
+    section.gallery h2 {
+      color: #ff4d6d;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .gallery-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      width: 180px;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .gallery-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      display: block;
+    }
+
+    .gallery-card p {
+      padding: 10px;
+      font-weight: bold;
+      color: #ff4d6d;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #ff4d6d;
+      color: #fff;
+    }
+
+    /* Animasi sinematik */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Momoyo</h1>
+    <p class="slogan">“Keceriaan Manis dalam Setiap Gigitan!”</p>
+  </header>
+
+  <!-- Kelebihan Momoyo -->
+  <section class="features">
+    <div class="feature-card fade-in" style="animation-delay:0.2s;">
+      <img src="https://i.ibb.co/K9Gg5Fs/feature1.png" alt="Rasa Lezat">
+      <h3>Rasa Lezat</h3>
+      <p>Setiap produk Momoyo dibuat dengan rasa yang unik dan menggugah selera.</p>
+      <button class="btn-info">Lihat Info</button>
+    </div>
+    <div class="feature-card fade-in" style="animation-delay:0.4s;">
+      <img src="https://i.ibb.co/9Yh2qXg/feature2.png" alt="Kualitas Terbaik">
+      <h3>Kualitas Terbaik</h3>
+      <p>Bahan berkualitas tinggi, aman, dan dijamin segar untuk setiap gigitan.</p>
+      <button class="btn-info">Lihat Info</button>
+    </div>
+    <div class="feature-card fade-in" style="animation-delay:0.6s;">
+      <img src="https://i.ibb.co/ChNDP8P/feature3.png" alt="Cocok untuk Semua">
+      <h3>Cocok untuk Semua</h3>
+      <p>Mudah dinikmati semua usia, dari anak-anak hingga dewasa.</p>
+      <button class="btn-info">Lihat Info</button>
+    </div>
+  </section>
+
+  <!-- Galeri Menu -->
+  <section class="gallery">
+    <h2>Menu Favorit</h2>
+    <div class="gallery-grid">
+      <div class="gallery-card fade-in" style="animation-delay:0.2s;">
+        <img src="https://i.ibb.co/7jYsy6L/momoyo-menu1.png" alt="Menu 1">
+        <p>Momoyo Strawberry</p>
+      </div>
+      <div class="gallery-card fade-in" style="animation-delay:0.4s;">
+        <img src="https://i.ibb.co/JcTqv5X/momoyo-choco.png" alt="Menu 2">
+        <p>Momoyo Choco</p>
+      </div>
+      <div class="gallery-card fade-in" style="animation-delay:0.6s;">
+        <img src="https://i.ibb.co/qypjT6B/momoyo-milk.png" alt="Menu 3">
+        <p>Momoyo Milk</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Momoyo. Semua hak cipta dilindungi.
+  </footer>
+
+  <script>
+    // Tombol Info
+    const infoButtons = document.querySelectorAll('.btn-info');
+    infoButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert("Momoyo adalah camilan yang manis, lezat, dan berkualitas tinggi. Cocok untuk semua usia!");
+      });
+    });
+  </script>
+</body>
+</html>
